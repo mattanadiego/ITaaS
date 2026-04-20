@@ -1,0 +1,15 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "GRAPH_TENANT_ID": "<tenant-id>",
+    "GRAPH_CLIENT_ID": "<app-registration-client-id>",
+    "GRAPH_CLIENT_SECRET": "<app-registration-secret-opcional-si-no-usas-managed-identity>",
+    "PAGERDUTY_ROUTING_KEY": "<routing-key>",
+    "ALERT_FILTER_SEVERITIES": "high",
+    "ALERT_FILTER_CLASSIFICATIONS": "truePositive",
+    "ALERT_FILTER_STATUS_EXCLUDE": "resolved",
+    "TIMER_SCHEDULE": "0 */5 * * * *"
+  }
+}

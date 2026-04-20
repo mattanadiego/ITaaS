@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="27.0.6">
+  <diagram name="Defender to PagerDuty Flow" id="V24xFckcG0HRbqPZfOeV">
+    <mxGraphModel dx="1603" dy="865" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-1" value="Microsoft Defender&#xa;(Endpoint, Identity, O365) " vertex="1" parent="1">
+          <mxGeometry x="80" y="40" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-2" value="Microsoft Graph API&#xa;/security/alerts_v2" vertex="1" parent="1">
+          <mxGeometry x="80" y="170" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-3" value="Script / Azure Function&#xa;(Node.js / Python) &#xa;&#xa;- Consulta Graph&#xa;- Filtra alertas&#xa;- Mapea formato" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-4" value="PagerDuty Events API&#xa;(Webhook)" vertex="1" parent="1">
+          <mxGeometry x="80" y="480" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-5" value=" Incidente en PagerDuty&#xa;(alerta crítica) " vertex="1" parent="1">
+          <mxGeometry x="80" y="600" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-7" value="&lt;span&gt; (filtro)&lt;/span&gt;&lt;div&gt;&lt;span&gt;classification = truePositive&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;severity = high&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="240" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-8" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BgiSn5WxHX_pss-_ds2e-2" target="BgiSn5WxHX_pss-_ds2e-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="230" as="sourcePoint" />
+            <mxPoint x="340" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-9" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BgiSn5WxHX_pss-_ds2e-1" target="BgiSn5WxHX_pss-_ds2e-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="230" as="sourcePoint" />
+            <mxPoint x="340" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BgiSn5WxHX_pss-_ds2e-3" target="BgiSn5WxHX_pss-_ds2e-4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="580" as="sourcePoint" />
+            <mxPoint x="340" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BgiSn5WxHX_pss-_ds2e-11" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BgiSn5WxHX_pss-_ds2e-4" target="BgiSn5WxHX_pss-_ds2e-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="630" as="sourcePoint" />
+            <mxPoint x="230" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,23 @@
+{
+  "name": "itaas",
+  "version": "1.0.0",
+  "main": "src/functions/index.js",
+  "scripts": {
+    "start": "func start",
+    "start:http": "func start --functions ingestSentinelIncident health",
+    "timer-once": "func start --functions pollDefenderAlerts",
+    "test": "echo \"Sin tests automáticos todavía\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@azure/functions": "^4.12.0",
+    "@azure/identity": "^4.13.1",
+    "axios": "^1.14.0"
+  },
+  "devDependencies": {
+    "azure-functions-core-tools": "^4.9.0"
+  }
+}
