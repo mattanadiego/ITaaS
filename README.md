@@ -76,7 +76,7 @@ curl -s -X POST "http://localhost:7071/api/ingestSentinelIncident?code=CODE" ^
 func azure functionapp publish <NOMBRE_FUNCTION_APP>
 ```
 
-## Integracion recomendada segun tus documentos
+## Integracion recomendada segun documentos
 
 - Si quieres simplicidad y control total de filtros de Defender, usa el Timer (`pollDefenderAlerts`).
 - Si ya tienes Microsoft Sentinel como orquestador, usa Playbook + HTTP (`ingestSentinelIncident`).
